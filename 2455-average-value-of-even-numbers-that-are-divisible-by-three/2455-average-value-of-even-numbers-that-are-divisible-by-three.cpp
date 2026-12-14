@@ -1,0 +1,20 @@
+//time complexity will be O(n) and space complexity will be O(1)
+class Solution {
+public:
+    int averageValue(vector<int>& nums) {
+        int sum = 0;
+        int count = 0;
+
+        for (int x : nums) {
+            if (x % 6 == 0) {
+                sum += x;
+                count++;
+            }
+        }
+
+        if (count == 0)
+            return 0;
+
+        return sum / count;
+    }
+};
